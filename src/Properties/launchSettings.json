@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "function_app_isolated": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7175",
+      "launchBrowser": false
+    }
+  }
+}
